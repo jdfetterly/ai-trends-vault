@@ -1,0 +1,19 @@
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env/config
+.env
+.env.*
+
+# macOS cruft
+.DS_Store
+
+# Obsidian workspace folder
+vault/.obsidian/

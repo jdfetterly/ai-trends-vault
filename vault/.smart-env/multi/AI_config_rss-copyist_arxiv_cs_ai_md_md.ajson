@@ -1,0 +1,3 @@
+
+"smart_sources:AI/config/rss-copyist arxiv cs ai.md.md": null,
+"smart_sources:AI/config/rss-copyist/arxiv cs ai.md.md": {"path":"AI/config/rss-copyist/arxiv cs ai.md.md","last_embed":{"hash":null},"embeddings":{},"last_read":{"hash":"b5elhh","at":1761502082099},"class_name":"SmartSource","last_import":{"mtime":1761501850754,"size":199,"at":1761502082101,"hash":"b5elhh"},"blocks":{"#---frontmatter---":[1,9]},"outlinks":[],"metadata":{"tags":["#feed"],"feed":{"name":"arXiv cs.AI","url":"https://export.arxiv.org/rss/cs.AI","path":"AI/Papers","template":"AI/Config/rss_template_papers.mustache","filename":"{{date:YYYY-MM-DD}}-{{slug}}"}},"task_lines":[]},

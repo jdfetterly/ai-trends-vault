@@ -1,0 +1,22 @@
+{
+  "name": "ai-trends-vault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "normalize": "tsx scripts/normalize-topics.ts",
+    "postcreate": "tsx scripts/post-create-hooks.ts",
+    "fetch:papers": "tsx scripts/fetch-papers.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "gray-matter": "^4.0.3",
+    "rss-parser": "^3.13.0"
+  }
+}

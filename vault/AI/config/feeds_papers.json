@@ -1,0 +1,8 @@
+{
+  "feeds": [
+    "https://export.arxiv.org/rss/cs.AI",
+    "https://export.arxiv.org/rss/cs.CL",
+    "https://export.arxiv.org/rss/cs.LG",
+    "https://export.arxiv.org/rss/stat.ML"
+  ]
+}
